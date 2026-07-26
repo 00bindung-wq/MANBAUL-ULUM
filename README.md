@@ -1,2 +1,15 @@
-# MANBAUL-ULUM
-Yayasan
+{
+  "name": "Manbaul Ulum Super App",
+  "short_name": "Manbaul Ulum",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
